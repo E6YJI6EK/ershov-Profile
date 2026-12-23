@@ -19,6 +19,22 @@
 <span style="font-size:18px;color:#186d62"><b>Git　　 Linux　　 HTML　　 CSS</b></span>
 </td></tr>
 <!-- subscribe -->
+<tr><td>
+<table cellpadding="16" cellspacing="0"><tr>
+<td bgcolor="#2859be">
+<a id="subscribe" href="#subscribe" role="button"
+style="color:white;font-size:21px;text-decoration:none"><b>Подписаться</b></a>
+</td></tr></table>
+<script>
+const button = document.getElementById('subscribe')
+button.onclick = e => {
+  e.preventDefault()
+  const on = button.textContent.trim() === 'Подписаться'
+  button.textContent = on ? 'Вы подписаны' : 'Подписаться'
+  button.setAttribute('aria-pressed', String(on))
+}
+</script>
+</td></tr>
 <tr><td bgcolor="#f4f8fa">
 <span style="color:#426074;font-size:17px">Саратов　 /　 2026</span>
 </td></tr>
